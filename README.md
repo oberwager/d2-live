@@ -3,10 +3,10 @@
 <h2>Generate Live Diagram URLs with D2</h2>
 
 [![Publish Status](https://github.com/oberwager/d2-live/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/oberwager/d2-live/actions/workflows/docker-publish.yml)
-[![Build Status](https://github.com/oberwager/d2-live/actions/workflows/build.yml/badge.svg)](https://github.com/oberwager/d2-live/actions/workflows/build.yml)
+[![CI](https://github.com/oberwager/d2-live/actions/workflows/ci.yml/badge.svg?event=pull_request)](https://github.com/oberwager/d2-live/actions/workflows/ci.yml)
 [![Uptime](https://uptime.lucas.tools/api/badge/2/uptime/240)](https://uptime.lucas.tools/)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](https://github.com/oberwager/d2-live/blob/master/LICENSE)
-[![Coverage Status](https://coveralls.io/repos/github/oberwager/d2-live/badge.svg?branch=master)](https://coveralls.io/github/oberwager/d2-live?branch=master)
+[![Coverage Status](https://coveralls.io/repos/github/oberwager/d2-live/badge.svg?branch=main)](https://coveralls.io/github/oberwager/d2-live?branch=main)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-yellow?style=flat-square&logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/lucasobe)
 </div>
 
