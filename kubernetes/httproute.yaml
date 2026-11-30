@@ -1,0 +1,16 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: d2-live
+  namespace: d2-live
+spec:
+  parentRefs:
+    - name: external
+      namespace: kube-system
+      sectionName: lucas-tools-https
+  hostnames:
+    - d2.lucas.tools
+  rules:
+    - backendRefs:
+        - name: d2-live
+          port: 8090
