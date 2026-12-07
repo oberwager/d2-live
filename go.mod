@@ -1,6 +1,6 @@
 module github.com/oberwager/d2-live
 
-go 1.26.1
+go 1.27.4
 
 require (
 	github.com/husobee/vestigo v1.1.1
