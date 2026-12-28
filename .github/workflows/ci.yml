@@ -15,4 +15,4 @@ permissions:
 
 jobs:
   ci:
-    uses: oberwager/homelab/.github/workflows/go-ci.yml@main
+    uses: oberwager/homelab/.github/workflows/go-ci.yml@267030e66f510a9f73b2f5a1b8fa53fee0d57fdd # main
